@@ -22,6 +22,9 @@ applications:
       - name: "Maya 2025 + Redshift 2027.0.4"
         rez_package: maya_software-2025 redshift_maya_plugin-2027.0.4 maya_custom_plugin-1.0 bifrost_maya_plugin-2.14+ usd_maya_plugin lookdevx_maya_plugin-1.6.0 deadline_maya_plugin-1.0 opendrt_ocio-1.0.0 maya_zirail_plugin maya_zispread_plugin-1.8
         command: maya
+      - name: "Maya 2025 + Redshift 2027.1.0"
+        rez_package: maya_software-2025 redshift_maya_plugin-2027.1.0 maya_custom_plugin-1.0 bifrost_maya_plugin-2.14+ usd_maya_plugin lookdevx_maya_plugin-1.6.0 deadline_maya_plugin-1.0 opendrt_ocio-1.0.0 maya_zirail_plugin maya_zispread_plugin-1.8
+        command: maya
       - name: "Maya 2025 + Renderman 26.3"
         rez_package: maya_software-2025 renderman_maya_plugin-26.3 maya_custom_plugin-1.0 bifrost_maya_plugin-2.14+ usd_maya_plugin lookdevx_maya_plugin-1.6.0 deadline_maya_plugin-1.0 opendrt_ocio-1.0.0 maya_zirail_plugin maya_zispread_plugin-1.8
         command: maya
@@ -113,11 +116,17 @@ applications:
       - name: "Houdini Core 22.0.466 + Redshift 2027.0.4"
         rez_package: houdini_software-22.0.466 redshift_houdini_plugin-2027.0.4 houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin
         command: houdinicore
+      - name: "Houdini Core 22.0.466 + Redshift 2027.1.0"
+        rez_package: houdini_software-22.0.466 redshift_houdini_plugin-2027.1.0 houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin
+        command: houdinicore
       - name: "Houdini FX 22.0.466 + HtoA 6.5.4.0"
         rez_package: houdini_software-22.0.466 axiom_plugin-3.3.086 arnold_houdini_plugin-6.5.4.0 houdini_labs_plugin-22 opendrt_ocio-1.0.0 rombotools_plugin-2.0.4 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin
         command: houdinifx 
       - name: "Houdini FX 22.0.466 + Redshift 2027.0.4"
         rez_package: houdini_software-22.0.466 axiom_plugin-3.3.086 redshift_houdini_plugin-2027.0.4 houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin
+        command: houdinifx
+      - name: "Houdini FX 22.0.466 + Redshift 2027.1.0"
+        rez_package: houdini_software-22.0.466 axiom_plugin-3.3.086 redshift_houdini_plugin-2027.1.0 houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin
         command: houdinifx
       - name: "Houdini FX 22.0.466 Workshops (Arnold)"
         rez_package: houdini_software-22.0.466 axiom_plugin-3.3.086 arnold_houdini_plugin-6.5.4.0 dja_filmFX_houdini_plugin rebelway_houdini_plugin houdini_labs_plugin-22 opendrt_ocio-1.0.0 rombotools_plugin-2.0.4 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin houdini_fxhoudinimcp_plugin-2.28.2
@@ -136,9 +145,15 @@ applications:
       - name: "Houdini Core 22.0.508 + Renderman 28"
         rez_package: houdini_software-22.0.508 renderman_houdini_plugin-28.0 houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin houdini_fxhoudinimcp_plugin-2.28.2
         command: houdinicore
+      - name: "Houdini Core 22.0.508 + Redshift 2027.1.0"
+        rez_package: houdini_software-22.0.508 redshift_houdini_plugin-2027.1.0 houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin houdini_fxhoudinimcp_plugin-2.28.2
+        command: houdinicore
       - name: "Houdini FX 22.0.508 + Renderman 28"
         rez_package: houdini_software-22.0.508 renderman_houdini_plugin-28.0 houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin houdini_fxhoudinimcp_plugin-2.28.2
         command: houdinifx 
+      - name: "Houdini FX 22.0.508 + Redshift 2027.1.0"
+        rez_package: houdini_software-22.0.508 redshift_houdini_plugin-2027.1.0 houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin houdini_fxhoudinimcp_plugin-2.28.2
+        command: houdinifx
       - name: "Houdini FX 22.0.508 Workshops (Renderman)"
         rez_package: houdini_software-22.0.508 renderman_houdini_plugin-28.0 dja_filmFX_houdini_plugin rebelway_houdini_plugin houdini_labs_plugin-22 opendrt_ocio-1.0.0 houdini_odtools_plugin-4.96 houdini_mops_plugin-1.12.0 houdini_qlib_plugin-0.2.285 houdini_bms_converter_plugin houdini_fxhoudinimcp_plugin-2.28.2
         command: houdinifx
